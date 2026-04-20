@@ -719,8 +719,8 @@ class ThermalMonitor(ProcessTaskBase):
     # Initial update interval
     INITIAL_INTERVAL = 5
 
-    # Update interval value
-    UPDATE_INTERVAL = 60
+    # Refresh fan/temperature data in STATE_DB every 5 seconds
+    UPDATE_INTERVAL = 5
 
     # Update elapse threshold. If update used time is larger than the value, generate a warning log.
     UPDATE_ELAPSED_THRESHOLD = 30
